@@ -13,6 +13,7 @@ import EventPage from "./pages/EventPage";
 import CreateEventPage from "./pages/CreateEventPage";
 import MyTicketsPage from "./pages/MyTicketsPage";
 import MarketplacePage from "./pages/MarketplacePage";
+import VerifyPage from "./pages/VerifyPage";
 
 function AppContent() {
   const navigate = useNavigate();
@@ -52,6 +53,7 @@ function AppContent() {
           path="/marketplace"
           element={<MarketplacePage onViewEvent={handleViewEvent} />}
         />
+        <Route path="/verify" element={<VerifyPage />} />
       </Routes>
     </div>
   );
